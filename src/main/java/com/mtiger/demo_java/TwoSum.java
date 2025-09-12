@@ -9,7 +9,7 @@ public final class TwoSum {
 
 	public static int[] twoSumIndices(int[] nums, int target) {
 		if (nums == null)
-			throw new IllegalArgumentException("  nums is null");
+			throw new IllegalArgumentException("ALLLLL  nums is null");
 		if (nums.length < 2)
 			throw new IllegalArgumentException("need at least two elements");
 
